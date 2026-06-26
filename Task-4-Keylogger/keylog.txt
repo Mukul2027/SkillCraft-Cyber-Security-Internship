@@ -1,0 +1,1 @@
+[shift]Hello[space][shift][shift]World[shift_r][shift_r][shift_r][shift_r]![esc]
